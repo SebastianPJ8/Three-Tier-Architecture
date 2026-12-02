@@ -81,12 +81,12 @@ Locate the database configuration:
 Replace it with your actual Amazon RDS details:
 
 ```python
-db = pymysql.connect(
-    host='YOUR-RDS-ENDPOINT',
-    user='admin',
-    password='YourPassword123!',
-    database='feedbackdb'
-)
+DB_CONFIG = {
+    host: 'YOUR-RDS-ENDPOINT',
+    user: 'admin',
+    password: 'YourPassword123!',
+    database: 'feedbackdb'
+}
 ```
 
 > Replace **YOUR-RDS-ENDPOINT** with the endpoint of your Amazon RDS instance.
